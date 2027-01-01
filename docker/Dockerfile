@@ -46,6 +46,11 @@ RUN curl -fsSL -o /tmp/claude-install.sh https://claude.ai/install.sh \
     && rm /tmp/claude-install.sh \
     && claude --version
 
+# Global Claude rules, loaded in every project.
+# Path is relative to the build context, which is docker/:
+#   docker build -t <image> docker/
+COPY CLAUDE.md /root/.claude/CLAUDE.md
+
 WORKDIR /workspace
 
 CMD ["bash"]
