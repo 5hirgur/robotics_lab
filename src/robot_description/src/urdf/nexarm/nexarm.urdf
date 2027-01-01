@@ -26,7 +26,7 @@
         rpy="0 0 0" />
       <geometry>
         <mesh
-          filename="package://NexArm0326new/meshes/base_link.STL" />
+          filename="package://robot_description/src/meshes/nexarm/base_link.STL" />
       </geometry>
       <material
         name="">
@@ -40,7 +40,7 @@
         rpy="0 0 0" />
       <geometry>
         <mesh
-          filename="package://NexArm0326new/meshes/base_link.STL" />
+          filename="package://robot_description/src/meshes/nexarm/base_link.STL" />
       </geometry>
     </collision>
   </link>
@@ -66,7 +66,7 @@
         rpy="0 0 0" />
       <geometry>
         <mesh
-          filename="package://NexArm0326new/meshes/link1.STL" />
+          filename="package://robot_description/src/meshes/nexarm/link1.STL" />
       </geometry>
       <material
         name="">
@@ -80,7 +80,7 @@
         rpy="0 0 0" />
       <geometry>
         <mesh
-          filename="package://NexArm0326new/meshes/link1.STL" />
+          filename="package://robot_description/src/meshes/nexarm/link1.STL" />
       </geometry>
     </collision>
   </link>
@@ -124,7 +124,7 @@
         rpy="0 0 0" />
       <geometry>
         <mesh
-          filename="package://NexArm0326new/meshes/link2.STL" />
+          filename="package://robot_description/src/meshes/nexarm/link2.STL" />
       </geometry>
       <material
         name="">
@@ -138,7 +138,7 @@
         rpy="0 0 0" />
       <geometry>
         <mesh
-          filename="package://NexArm0326new/meshes/link2.STL" />
+          filename="package://robot_description/src/meshes/nexarm/link2.STL" />
       </geometry>
     </collision>
   </link>
@@ -182,7 +182,7 @@
         rpy="0 0 0" />
       <geometry>
         <mesh
-          filename="package://NexArm0326new/meshes/link3.STL" />
+          filename="package://robot_description/src/meshes/nexarm/link3.STL" />
       </geometry>
       <material
         name="">
@@ -196,7 +196,7 @@
         rpy="0 0 0" />
       <geometry>
         <mesh
-          filename="package://NexArm0326new/meshes/link3.STL" />
+          filename="package://robot_description/src/meshes/nexarm/link3.STL" />
       </geometry>
     </collision>
   </link>
@@ -240,7 +240,7 @@
         rpy="0 0 0" />
       <geometry>
         <mesh
-          filename="package://NexArm0326new/meshes/link4.STL" />
+          filename="package://robot_description/src/meshes/nexarm/link4.STL" />
       </geometry>
       <material
         name="">
@@ -254,7 +254,7 @@
         rpy="0 0 0" />
       <geometry>
         <mesh
-          filename="package://NexArm0326new/meshes/link4.STL" />
+          filename="package://robot_description/src/meshes/nexarm/link4.STL" />
       </geometry>
     </collision>
   </link>
@@ -298,7 +298,7 @@
         rpy="0 0 0" />
       <geometry>
         <mesh
-          filename="package://NexArm0326new/meshes/camera_link.STL" />
+          filename="package://robot_description/src/meshes/nexarm/camera_link.STL" />
       </geometry>
       <material
         name="">
@@ -312,7 +312,7 @@
         rpy="0 0 0" />
       <geometry>
         <mesh
-          filename="package://NexArm0326new/meshes/camera_link.STL" />
+          filename="package://robot_description/src/meshes/nexarm/camera_link.STL" />
       </geometry>
     </collision>
   </link>
@@ -351,7 +351,7 @@
         rpy="0 0 0" />
       <geometry>
         <mesh
-          filename="package://NexArm0326new/meshes/link5.STL" />
+          filename="package://robot_description/src/meshes/nexarm/link5.STL" />
       </geometry>
       <material
         name="">
@@ -365,7 +365,7 @@
         rpy="0 0 0" />
       <geometry>
         <mesh
-          filename="package://NexArm0326new/meshes/link5.STL" />
+          filename="package://robot_description/src/meshes/nexarm/link5.STL" />
       </geometry>
     </collision>
   </link>
@@ -409,7 +409,7 @@
         rpy="0 0 0" />
       <geometry>
         <mesh
-          filename="package://NexArm0326new/meshes/gripper_link.STL" />
+          filename="package://robot_description/src/meshes/nexarm/gripper_link.STL" />
       </geometry>
       <material
         name="">
@@ -423,7 +423,7 @@
         rpy="0 0 0" />
       <geometry>
         <mesh
-          filename="package://NexArm0326new/meshes/gripper_link.STL" />
+          filename="package://robot_description/src/meshes/nexarm/gripper_link.STL" />
       </geometry>
     </collision>
   </link>
@@ -467,7 +467,7 @@
         rpy="0 0 0" />
       <geometry>
         <mesh
-          filename="package://NexArm0326new/meshes/gripper_base_link.STL" />
+          filename="package://robot_description/src/meshes/nexarm/gripper_base_link.STL" />
       </geometry>
       <material
         name="">
@@ -481,7 +481,7 @@
         rpy="0 0 0" />
       <geometry>
         <mesh
-          filename="package://NexArm0326new/meshes/gripper_base_link.STL" />
+          filename="package://robot_description/src/meshes/nexarm/gripper_base_link.STL" />
       </geometry>
     </collision>
   </link>
@@ -525,7 +525,7 @@
         rpy="0 0 0" />
       <geometry>
         <mesh
-          filename="package://NexArm0326new/meshes/right_jaw_link.STL" />
+          filename="package://robot_description/src/meshes/nexarm/right_jaw_link.STL" />
       </geometry>
       <material
         name="">
@@ -539,7 +539,7 @@
         rpy="0 0 0" />
       <geometry>
         <mesh
-          filename="package://NexArm0326new/meshes/right_jaw_link.STL" />
+          filename="package://robot_description/src/meshes/nexarm/right_jaw_link.STL" />
       </geometry>
     </collision>
   </link>
@@ -583,7 +583,7 @@
         rpy="0 0 0" />
       <geometry>
         <mesh
-          filename="package://NexArm0326new/meshes/left_jaw_link.STL" />
+          filename="package://robot_description/src/meshes/nexarm/left_jaw_link.STL" />
       </geometry>
       <material
         name="">
@@ -597,7 +597,7 @@
         rpy="0 0 0" />
       <geometry>
         <mesh
-          filename="package://NexArm0326new/meshes/left_jaw_link.STL" />
+          filename="package://robot_description/src/meshes/nexarm/left_jaw_link.STL" />
       </geometry>
     </collision>
   </link>
