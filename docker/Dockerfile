@@ -2,6 +2,7 @@ FROM ros:jazzy-ros-base-noble
 
 RUN apt-get update && apt-get install -y \
     git \
+    git-lfs \
     nano \
     build-essential \
     cmake \
