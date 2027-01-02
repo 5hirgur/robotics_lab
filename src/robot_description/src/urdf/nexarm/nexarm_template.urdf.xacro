@@ -66,6 +66,20 @@ Menagerie's README (https://github.com/google-deepmind/mujoco_menagerie/blob/mai
   <xacro:property name="joint5_lower" value="-2.09"/>
   <xacro:property name="joint5_upper" value="2.09"/>
 
+  <!-- Colours from MuJoCo Menagerie; camera_link colour is our choice -->
+  <material name="anodized_black">
+    <color rgba="0.18 0.185 0.195 1" />
+  </material>
+  <material name="matte_charcoal">
+    <color rgba="0.21 0.215 0.225 1" />
+  </material>
+  <material name="anodized_charcoal">
+    <color rgba="0.24 0.245 0.255 1" />
+  </material>
+  <material name="silicone_black">
+    <color rgba="0.16 0.16 0.17 1" />
+  </material>
+
   <link
     name="base_link">
     <inertial>
@@ -90,11 +104,7 @@ Menagerie's README (https://github.com/google-deepmind/mujoco_menagerie/blob/mai
         <mesh
           filename="package://robot_description/src/meshes/nexarm/base_link.STL" />
       </geometry>
-      <material
-        name="">
-        <color
-          rgba="0.79216 0.81961 0.93333 1" />
-      </material>
+      <material name="anodized_black" />
     </visual>
     <collision>
       <origin
@@ -130,11 +140,7 @@ Menagerie's README (https://github.com/google-deepmind/mujoco_menagerie/blob/mai
         <mesh
           filename="package://robot_description/src/meshes/nexarm/link1.STL" />
       </geometry>
-      <material
-        name="">
-        <color
-          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
-      </material>
+      <material name="matte_charcoal" />
     </visual>
     <collision>
       <origin
@@ -188,11 +194,7 @@ Menagerie's README (https://github.com/google-deepmind/mujoco_menagerie/blob/mai
         <mesh
           filename="package://robot_description/src/meshes/nexarm/link2.STL" />
       </geometry>
-      <material
-        name="">
-        <color
-          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
-      </material>
+      <material name="anodized_charcoal" />
     </visual>
     <collision>
       <origin
@@ -246,11 +248,7 @@ Menagerie's README (https://github.com/google-deepmind/mujoco_menagerie/blob/mai
         <mesh
           filename="package://robot_description/src/meshes/nexarm/link3.STL" />
       </geometry>
-      <material
-        name="">
-        <color
-          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
-      </material>
+      <material name="anodized_charcoal" />
     </visual>
     <collision>
       <origin
@@ -304,11 +302,7 @@ Menagerie's README (https://github.com/google-deepmind/mujoco_menagerie/blob/mai
         <mesh
           filename="package://robot_description/src/meshes/nexarm/link4.STL" />
       </geometry>
-      <material
-        name="">
-        <color
-          rgba="0.79216 0.81961 0.93333 1" />
-      </material>
+      <material name="matte_charcoal" />
     </visual>
     <collision>
       <origin
@@ -376,11 +370,7 @@ Menagerie's README (https://github.com/google-deepmind/mujoco_menagerie/blob/mai
               filename="package://robot_description/src/meshes/nexarm/camera_link.STL" />
           </xacro:if>
         </geometry>
-        <material
-          name="">
-          <color
-            rgba="0.79216 0.81961 0.93333 1" />
-        </material>
+        <material name="anodized_black" />
       </visual>
       <collision>
         <origin
@@ -432,11 +422,7 @@ Menagerie's README (https://github.com/google-deepmind/mujoco_menagerie/blob/mai
         <mesh
           filename="package://robot_description/src/meshes/nexarm/link5.STL" />
       </geometry>
-      <material
-        name="">
-        <color
-          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
-      </material>
+      <material name="anodized_charcoal" />
     </visual>
     <collision>
       <origin
@@ -490,11 +476,7 @@ Menagerie's README (https://github.com/google-deepmind/mujoco_menagerie/blob/mai
         <mesh
           filename="package://robot_description/src/meshes/nexarm/gripper_link.STL" />
       </geometry>
-      <material
-        name="">
-        <color
-          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
-      </material>
+      <material name="anodized_black" />
     </visual>
     <collision>
       <origin
@@ -548,11 +530,7 @@ Menagerie's README (https://github.com/google-deepmind/mujoco_menagerie/blob/mai
         <mesh
           filename="package://robot_description/src/meshes/nexarm/gripper_base_link.STL" />
       </geometry>
-      <material
-        name="">
-        <color
-          rgba="0.79216 0.81961 0.93333 1" />
-      </material>
+      <material name="anodized_charcoal" />
     </visual>
     <collision>
       <origin
@@ -606,11 +584,7 @@ Menagerie's README (https://github.com/google-deepmind/mujoco_menagerie/blob/mai
         <mesh
           filename="package://robot_description/src/meshes/nexarm/right_jaw_link.STL" />
       </geometry>
-      <material
-        name="">
-        <color
-          rgba="0.79216 0.81961 0.93333 1" />
-      </material>
+      <material name="silicone_black" />
     </visual>
     <collision>
       <origin
@@ -664,11 +638,7 @@ Menagerie's README (https://github.com/google-deepmind/mujoco_menagerie/blob/mai
         <mesh
           filename="package://robot_description/src/meshes/nexarm/left_jaw_link.STL" />
       </geometry>
-      <material
-        name="">
-        <color
-          rgba="0.79216 0.81961 0.93333 1" />
-      </material>
+      <material name="silicone_black" />
     </visual>
     <collision>
       <origin
